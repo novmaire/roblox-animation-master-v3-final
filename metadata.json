@@ -1,0 +1,6 @@
+{
+  "name": "Roblox Animation Studio",
+  "description": "Roblox Animation Studio — 3D character rig and studio viewport powered by Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
